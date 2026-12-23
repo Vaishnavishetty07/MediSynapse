@@ -1,0 +1,37 @@
+MediSynapse: how to run it
+==========================
+
+You need Python 3 (https://www.python.org/downloads/). Nothing else.
+
+MAC or LINUX
+  1. Unzip this folder.
+  2. Open Terminal and go into the folder:   cd path/to/medisynapse
+  3. Run:                                    bash run.sh
+  4. Open http://localhost:8080 in your browser.
+
+WINDOWS
+  1. Unzip this folder.
+  2. Double-click run.bat
+  3. Open http://localhost:8080 in your browser.
+
+The first run installs a few small packages and takes about a minute.
+Stop the app with Ctrl+C in the terminal window.
+
+SIGN IN (demo accounts, shown on each sign-in page)
+  Patient         aisha@medisynapse.demo      Demo-Patient-2026
+  Doctor          dr.rao@medisynapse.demo     Demo-Doctor-2026
+  Administrator   admin@medisynapse.demo      Demo-Admin-2026
+  Change these in the Account page before sharing the server with anyone.
+
+TRY IT
+  1. Doctor: open the Review queue, pick "loss of smell". Click the finding to see the heatmap,
+     zoom the film, then Edit / Agree / Disagree, write an impression and sign.
+  2. Patient: open "My X-rays and reports" and download the signed PDF.
+  3. Administrator: approve the waiting doctor under People, or run Model accuracy.
+
+IMPORTANT
+  - It starts with a demo image engine: a rule-based demo, not a trained model.
+    It works on the built-in sample drawings only. Do not use it on real patients.
+  - The sample X-rays are computer-drawn pictures, not real patients.
+  - Nothing here is a diagnosis. A doctor decides every finding.
+  - README.md explains the trained-model option, security notes and the layout.

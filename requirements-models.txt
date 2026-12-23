@@ -1,0 +1,9 @@
+# Trained models. Install on top of requirements.txt, then run: python install_models.py
+torch
+torchvision
+torchxrayvision
+scikit-image
+sentence-transformers
+pydicom
+scikit-learn
+datasets
